@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI HISTORY — История ИИ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 22px 8%;
+    background: #111a30;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #68e0e8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #68e0e8;
+}
+
+.hero {
+    min-height: 500px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: radial-gradient(circle at 80% 40%, #244a82, #080d1b 55%);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #b6c4df;
+    font-size: 18px;
+}
+
+.highlight {
+    color: #68e0e8;
+}
+
+.btn {
+    display: inline-block;
+    background: #4389ed;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #68e0e8;
+    color: #080d1b;
+}
+
+.portal {
+    width: 250px;
+    height: 300px;
+    border: 3px solid #68e0e8;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #4389ed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    flex-shrink: 0;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #a9b5cf;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.era {
+    background: #111a30;
+    border: 1px solid #263655;
+    padding: 22px;
+    border-radius: 15px;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.era:hover, .era.active {
+    border-color: #68e0e8;
+    transform: translateY(-4px);
+}
+
+.era small {
+    color: #68e0e8;
+    font-weight: bold;
+}
+
+.era h3 {
+    margin: 8px 0;
+}
+
+.details {
+    background: #142544;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border: 1px solid #35517d;
+}
+
+.details h3 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.details p {
+    color: #c3cee2;
+}
+
+.fact {
+    margin-top: 20px;
+    padding: 15px;
+    background: #20365a;
+    border-left: 4px solid #68e0e8;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #111a30;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #263655;
+}
+
+.card .icon {
+    font-size: 35px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card p {
+    color: #a9b5cf;
+}
+
+footer {
+    background: #111a30;
+    padding: 25px;
+    text-align: center;
+    color: #a9b5cf;
+}
+
+@media(max-width: 750px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 8%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .portal {
+        width: 180px;
+        height: 220px;
+        font-size: 65px;
+    }
+
+    .timeline, .features {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AI HISTORY</div>
+
+    <nav>
+        <a href="#history">Машина времени</a>
+        <a href="#features">О проекте</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>
+            Путешествие<br>
+            сквозь <span class="highlight">время ИИ</span>
+        </h1>
+
+        <p>
+            Узнай, как искусственный интеллект
+            прошёл путь от первых идей до современных
+            нейросетей, которые меняют наш мир.
+        </p>
+
+        <a href="#history" class="btn">
+            Начать путешествие →
+        </a>
+    </div>
+
+    <div class="portal">✧</div>
+</div>
+
+<section id="history">
+
+    <h2 class="section-title">🕰️ Машина времени</h2>
+
+    <p class="subtitle">
+        Выбери эпоху и узнай, как развивался
+        искусственный интеллект.
+    </p>
+
+    <div class="timeline" id="timeline"></div>
+
+    <div class="details">
+
+        <small id="year" class="highlight"></small>
+
+        <h3 id="title"></h3>
+
+        <p id="description"></p>
+
+        <div class="fact" id="fact"></div>
+
+    </div>
+
+</section>
+
+<section id="features">
+
+    <h2 class="section-title">Возможности AI HISTORY</h2>
+
+    <p class="subtitle">
+        Изучай историю искусственного интеллекта
+        в интерактивном формате.
+    </p>
+
+    <div class="features">
+
+        <div class="card">
+            <div class="icon">🕰️</div>
+            <h3>Машина времени</h3>
+            <p>
+                Переключайся между историческими эпохами
+                и наблюдай за развитием технологий.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>Интересные факты</h3>
+            <p>
+                Открывай важные события, научные открытия
+                и удивительные факты об искусственном интеллекте.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    AI HISTORY © 2026 |
+    Школьный проект «История и развитие ИИ»
+    <br>
+    Проект Кутузова Кирилла, 10А
+</footer>
+
+<script>
+
+const eras = [
+
+{
+year: "1950-е",
+name: "Зарождение искусственного интеллекта",
+description:
+"В 1950 году Алан Тьюринг опубликовал работу о машинном интеллекте. Учёные начали изучать возможность создания машин, способных выполнять интеллектуальные задачи.",
+fact:
+"В 1956 году на Дартмутском семинаре термин «искусственный интеллект» получил широкое распространение."
+},
+
+{
+year: "1980-е",
+name: "Экспертные системы",
+description:
+"Развиваются экспертные системы. Компьютеры используют базы знаний и специальные правила для решения задач в определённых областях.",
+fact:
+"Такие системы применялись в медицине и промышленности."
+},
+
+{
+year: "2000-е",
+name: "Машинное обучение",
+description:
+"Компьютеры начинают эффективнее находить закономерности в больших объёмах данных и учиться на примерах.",
+fact:
+"Машинное обучение используется для рекомендаций, фильтрации спама и распознавания речи."
+},
+
+{
+year: "2010-е",
+name: "Эра нейросетей",
+description:
+"Глубокое обучение помогает искусственному интеллекту распознавать изображения, переводить языки и понимать речь.",
+fact:
+"В 2012 году нейросеть AlexNet добилась большого успеха в распознавании изображений."
+},
+
+{
+year: "2020-е",
+name: "Генеративный искусственный интеллект",
+description:
+"Появляются мощные инструменты, способные создавать тексты, изображения, музыку и программный код.",
+fact:
+"В ноябре 2022 года ChatGPT стал доступен широкой публике."
+},
+
+{
+year: "Будущее",
+name: "Новая эра искусственного интеллекта",
+description:
+"Искусственный интеллект продолжает развиваться. Учёные работают над повышением надёжности, безопасности и возможностей ИИ.",
+fact:
+"Будущее ИИ зависит от научных открытий и ответственного использования технологий."
+}
+
+];
+
+const timeline = document.getElementById("timeline");
+
+eras.forEach((era, index) => {
+
+    const button = document.createElement("button");
+
+    button.className = "era";
+
+    button.innerHTML = `
+        <small>${era.year}</small>
+        <h3>${era.name}</h3>
+        <span>Узнать больше →</span>
+    `;
+
+    button.onclick = () => showEra(index);
+
+    timeline.appendChild(button);
+
+});
+
+function showEra(index) {
+
+    const era = eras[index];
+
+    document.getElementById("year").textContent = era.year;
+
+    document.getElementById("title").textContent = era.name;
+
+    document.getElementById("description").textContent =
+        era.description;
+
+    document.getElementById("fact").textContent =
+        "💡 Интересный факт: " + era.fact;
+
+    document.querySelectorAll(".era").forEach((button, i) => {
+        button.classList.toggle("active", i === index);
+    });
+
+}
+
+showEra(0);
+
+</script>
+
+</body>
+</html>
